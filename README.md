@@ -111,3 +111,5 @@ Back with another certification. Developer foundations was easy. Architect is wa
 
 Asif bhai got married and here I am back without any knowledge of all the hardwork I did again. Ugh it will be hard to recover this time now.
 The prodigal son returns near the end of November with another disastrous item. I resigned from TCS without a Job Offer. Lets begin system design and DSA but in PYTHON. We will need the advanced concepts for working out in pyspark and everything. Lets do it. No time. (21/11/2026)
+
+Still working and got selected for L2 in Virtusa; first ever L1 passing. Excited but got to know that hopium is a money killer through Aadil; gosh that guy has seen things in life. Let's get an offer asap and keep studying sql,python and pyspark. Got rejected from Virtusa coz immediate joiner I aint till now. Feb 17 is my last day in TCS. Life's changing fast. Pyspark Interview questions will be increasing a lot. I will focus on AWS DE and Databricks minorly. AWS DE is another OP field man. Need to see more. (06/12/2026)
