@@ -6,7 +6,7 @@ readme = "README.md"
 authors = [
     { name = "EdIrfan", email = "aliaman351@gmail.com" }
 ]
-requires-python = ">=3.14"
+requires-python = ">=3.14.4"
 dependencies = [
     "dbt-core>=1.12.7",
     "dbt-databricks>=1.13.1",
