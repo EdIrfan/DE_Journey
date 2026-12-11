@@ -43,4 +43,4 @@ models:
     
 seeds:
   dbt_tutorial_8:
-    +schema: bronze
+    +schema: source
