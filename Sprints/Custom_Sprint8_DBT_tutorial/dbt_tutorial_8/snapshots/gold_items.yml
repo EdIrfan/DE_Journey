@@ -1,0 +1,10 @@
+snapshots:
+    - name: gold_items
+      relation: ref('source_items_gold')
+      config:
+        schema: gold
+        database: dbt_tutorial_dev
+        unique_key: id
+        strategy: timestamp
+        updated_at: updateDate
+        dbt_valid_to_current: 'NULL'
